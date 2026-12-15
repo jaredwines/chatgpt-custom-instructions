@@ -10,6 +10,20 @@ Public, versioned copy of Jared's general ChatGPT custom instructions. The saved
 
 **How to use it:** In an authorized ChatGPT conversation, select the online Rotom Remote Desktop Commander device. Follow the guide: confirm Rotom's local identity before its scoped checks, or run the destination's exact `identity` command before `health` or `resources` on the same alias. Stop and report a wrong identity, changed host key, failed access, or unavailable device. The [RS access contract](https://github.com/jaredwines/rotom-support/blob/main/runbook/07-Users-and-Permissions.md#remote-desktop-commander-restricted-ssh-diagnostics) governs restrictions, rechecks, and repair. The native Codex CLI is not required for this path, though an ordinary ChatGPT session with the CLI stopped has not been independently verified. These repository instructions do not connect or activate the device.
 
+## One-time ChatGPT onboarding check
+
+Paste this prompt into a **new ChatGPT conversation** when you want to verify the connection. It authorizes only the listed read-only checks. Keep it in this README rather than the space-limited Custom Instructions field.
+
+```text
+Verify my ChatGPT diagnostic path to Rotom, Gateway, NAS, and PVE using the connected Rotom Remote Desktop Commander device. I authorize only the read-only checks in the current Rotom Support ChatGPT Desktop Commander guide for this verification.
+
+First, retrieve the current private Home Infrastructure Support project system, the Rotom Support guide at https://github.com/jaredwines/rotom-support/blob/main/guide/ChatGPT-Desktop-Commander.md, and its governing document 07 access section through authorized GitHub access. Identify the revisions used. If a required source is unavailable, stop and report that limitation. Do not use browser control or automation to retrieve it.
+
+Confirm the Rotom device is online. Run the guide's local identity checks first; proceed only if they identify rotom and desktopcmd. Then run its remaining scoped local checks. For Gateway, NAS, and PVE separately, run the guide's exact identity command first. Confirm the expected destination before running health and resources on that same alias, with each command in a separate terminal call. Stop the affected target if identity, access, or host trust is wrong or unverified.
+
+Report what you actually verified for each machine, including any failures or gaps. Distinguish source access, device availability, diagnostic output, saved Custom Instructions, and untested persistence. Do not infer that applications or backups are healthy. Do not install, change, repair, use sudo or personal credentials, loosen host trust, use proxies, run broader commands, or probe denied commands.
+```
+
 ## Repository structure
 
 | File | Purpose |
@@ -22,7 +36,7 @@ Public, versioned copy of Jared's general ChatGPT custom instructions. The saved
 1. Compare the current saved ChatGPT instructions with `custom-instructions.md`. Resolve any differences before changing either copy; do not overwrite newer instructions silently.
 2. Edit only the intended text in `custom-instructions.md`. Review the diff before publication and keep credentials and other authentication material out of the repository.
 3. Commit the reviewed file, copy its complete text into ChatGPT custom instructions, save, and compare the saved result with the repository file.
-4. In a fresh ChatGPT conversation, check one relevant routing behavior. A repository commit alone does not activate ChatGPT settings or prove MCP access.
+4. In a fresh ChatGPT conversation, check one relevant routing behavior; use the [one-time onboarding prompt](#one-time-chatgpt-onboarding-check) when verifying MCP access. A repository commit alone does not activate ChatGPT settings or prove MCP access.
 
 The linked Optimon, AI Project Registry, HIS, and Rotom Support projects retain their own authority. This copy grants no tool access or execution permission. It does not publish the private HIS project system itself or replace the public AI Project Registry.
 
