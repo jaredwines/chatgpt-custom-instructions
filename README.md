@@ -2,6 +2,14 @@
 
 Public, versioned copy of Jared's general ChatGPT custom instructions. The saved ChatGPT custom instructions are the active copy; this repository records a reviewed copy and its history. Its contents are public; keep credentials and other sensitive values out of every commit.
 
+## ChatGPT MCP access to home machines
+
+**Why Rotom:** Rotom already hosts the connected Remote Desktop Commander agent. One ChatGPT device can reach Rotom locally and Gateway, NAS, and PVE through three separate, direct, restricted SSH paths. This keeps the ChatGPT setup and maintenance focused on one agent while preserving an independent administration path outside it. The connection depends on Rotom being online; it cannot recover a Rotom outage.
+
+**What it can do:** For an authorized read-only diagnostic, ChatGPT can check Rotom's identity, uptime, memory, and agent-workspace disk usage with the scoped local checks in the [RS ChatGPT Desktop Commander guide](https://github.com/jaredwines/rotom-support/blob/main/guide/ChatGPT-Desktop-Commander.md). On Gateway, NAS, and PVE, each restricted connection accepts only `identity`, `health`, or `resources`. These are basic host diagnostics, not proof that applications, backups, or every service are healthy. This path does not grant an arbitrary remote shell, sudo, repair, or infrastructure changes.
+
+**How to use it:** In an authorized ChatGPT conversation, select the online Rotom Remote Desktop Commander device. Follow the guide: confirm Rotom's local identity before its scoped checks, or run the destination's exact `identity` command before `health` or `resources` on the same alias. Stop and report a wrong identity, changed host key, failed access, or unavailable device. The [RS access contract](https://github.com/jaredwines/rotom-support/blob/main/runbook/07-Users-and-Permissions.md#remote-desktop-commander-restricted-ssh-diagnostics) governs restrictions, rechecks, and repair. The native Codex CLI is not required for this path, though an ordinary ChatGPT session with the CLI stopped has not been independently verified. These repository instructions do not connect or activate the device.
+
 ## Repository structure
 
 | File | Purpose |
