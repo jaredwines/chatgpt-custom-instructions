@@ -17,7 +17,7 @@ Paste this prompt into a **new ChatGPT conversation** when you want to verify th
 ```text
 Verify my ChatGPT diagnostic path to Rotom, Gateway, NAS, and PVE using the connected Rotom Remote Desktop Commander device. I authorize only the read-only checks in the current Rotom Support ChatGPT Desktop Commander guide for this verification.
 
-First, retrieve the current private Home Infrastructure Support project system, the Rotom Support guide at https://github.com/jaredwines/rotom-support/blob/main/guide/ChatGPT-Desktop-Commander.md, and its governing document 07 access section through authorized GitHub access. Identify the revisions used. If a required source is unavailable, stop and report that limitation. Do not use browser control or automation to retrieve it.
+First, retrieve the required current authorized private governing sources configured for this task (if they are not identified or available, stop), the Rotom Support guide at https://github.com/jaredwines/rotom-support/blob/main/guide/ChatGPT-Desktop-Commander.md, and its governing document 07 access section through authorized GitHub access. Identify the revisions used. If a required source is unavailable, stop and report that limitation. Do not use browser control or automation to retrieve it.
 
 Confirm the Rotom device is online. Run the guide's local identity checks first; proceed only if they identify rotom and desktopcmd. Then run its remaining scoped local checks. For Gateway, NAS, and PVE separately, run the guide's exact identity command first. Confirm the expected destination before running health and resources on that same alias, with each command in a separate terminal call. Stop the affected target if identity, access, or host trust is wrong or unverified.
 
@@ -38,7 +38,7 @@ Report what you actually verified for each machine, including any failures or ga
 3. Commit reviewed public-safe changes when necessary. Merge the intended changes into the active ChatGPT settings, preserving authorized private additions and existing safeguards. Verify the saved result against the intended combined configuration; do not require exact equality with the public file or publish the private configuration.
 4. In a fresh ChatGPT conversation, check relevant routing behavior and any affected private integration within its authorized audience; use the [one-time onboarding prompt](#one-time-chatgpt-onboarding-check) when verifying MCP access. A repository commit alone does not activate ChatGPT settings or prove MCP access.
 
-The linked Optimon, AI Project Registry, HIS, and Rotom Support projects retain their own authority. This copy grants no tool access or execution permission. It does not publish the private HIS project system itself or replace the public AI Project Registry.
+The linked Optimon, AI Project Registry, Cross-Repository Impact Framework and Rotom Support projects, and any separately authorized private governing sources, retain their own authority. This copy grants no tool access or execution permission and does not replace the public AI Project Registry or the active private configuration. Use [CRIF](https://github.com/jaredwines/cross-repository-impact-framework) only for applicable maintenance-time impact assessment; report findings privately and obtain separate approval for downstream writes.
 
 ## Validation status
 
